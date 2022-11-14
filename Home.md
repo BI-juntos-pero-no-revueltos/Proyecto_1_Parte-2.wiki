@@ -1,6 +1,14 @@
+# Proyecto 1 Inteligencia de Negocios
 
-[Proyecto 1 parte 2.pdf](https://github.com/BI-juntos-pero-no-revueltos/Proyecto_1_Parte-2/files/9999349/Proyecto.1.parte.2.pdf)
+## Integrantes:
+- Luisa Fernanda Fuentes Ladino - 202014321
+- Andrés Felipe Lugo Saavedra - 202012538 
+- Juan Alejandro Charry Gavilán - 201923748 
 
+## Entregables: 
+- [Informe Proyecto 1 parte 2](https://github.com/BI-juntos-pero-no-revueltos/Proyecto_1_Parte-2/files/9999349/Proyecto.1.parte.2.pdf)
+- [Link video](https://uniandes-my.sharepoint.com/:v:/g/personal/l_fuentesl_uniandes_edu_co/EQFLX99-xiBFmB58uBdrpcsBRXmCCBpZb-3VGVXfpqiewA?e=eCTeDe)
+- [Repositorio con el software implementado](https://github.com/BI-juntos-pero-no-revueltos/Proyecto_1_Parte-2)
 
 
 
